@@ -3,7 +3,7 @@
   <!-- Try to target the POS header logo image -->
   <template id="pos_replace_logo" inherit_id="point_of_sale.Chrome">
     <xpath expr="//img[contains(@class, 'o_logo') or contains(@class, 'o_pos_logo')]" position="attributes">
-      <attribute name="src">/pos_branding_logo/static/src/img/laterna_logo.png</attribute>
+      <attribute name="src">/pos_branding_logo/static/src/img/laterna_logo.svg</attribute>
       <attribute name="alt">Laterna</attribute>
     </xpath>
   </template>
