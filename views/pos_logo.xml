@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <!-- Try to target the POS header logo image -->
+  <template id="pos_replace_logo" inherit_id="point_of_sale.Chrome">
+    <xpath expr="//img[contains(@class, 'o_logo') or contains(@class, 'o_pos_logo')]" position="attributes">
+      <attribute name="src">/pos_branding_logo/static/src/img/laterna_logo.png</attribute>
+      <attribute name="alt">Laterna</attribute>
+    </xpath>
+  </template>
+
+  <template id="assets" inherit_id="point_of_sale.assets">
+    <xpath expr="." position="inside">
+      <link rel="stylesheet" type="scss" href="/pos_branding_logo/static/src/scss/pos_brand.scss"/>
+    </xpath>
+  </template>
+</odoo>
