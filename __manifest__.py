@@ -7,6 +7,7 @@
         "point_of_sale.assets": [
             "pos_branding_logo/static/src/scss/pos_brand.scss",
         ],
+    "data": ["views/pos_logo.xml"],
     },
     "license": "LGPL-3",
 }
